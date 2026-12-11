@@ -1,8 +1,3 @@
-"""
-Đánh giá hiệu năng thời gian thực (FPS, Độ trễ ms/frame, Số lượng tham số & Dung lượng mô hình)
-của Pipeline 2 giai đoạn: YOLO26 (yolo26n.pt NMS-Free End-to-End) + Mạng học sâu CNN (MobileNetV3-Small).
-Xuất biểu đồ báo cáo 300 DPI: reports/figures/yolo26_benchmark.png
-"""
 
 import json
 import os
