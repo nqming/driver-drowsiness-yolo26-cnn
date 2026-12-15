@@ -1,11 +1,3 @@
-/**
- * Logic điều khiển Buồng lái Ô tô Thông minh (frontend/app.js)
- * - Kết nối WebSocket thời gian thực (/ws/telemetry) kèm dự phòng HTTP Polling
- * - Tích hợp Web Audio API phát còi báo động khẩn cấp Mức 2
- * - Tích hợp Web Speech API (speechSynthesis, ngôn ngữ vi-VN) đọc cảnh báo tiếng Việt
- * - Vẽ biểu đồ đường thời gian thực 30 giây bằng Chart.js
- */
-
 (() => {
   // ==================== TRẠNG THÁI ỨNG DỤNG ====================
   let audioEnabled = true;
