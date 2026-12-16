@@ -1,7 +1,3 @@
-"""
-Quản lý cơ sở dữ liệu SQLite (logs/drowsiness_logs.db) lưu trữ lịch sử vi phạm ngủ gật,
-ảnh chụp hiện trường (snapshots) và xuất báo cáo định dạng CSV chuẩn tiếng Việt (UTF-8 BOM).
-"""
 
 import csv
 import io
