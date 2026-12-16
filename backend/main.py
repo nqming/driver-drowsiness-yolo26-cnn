@@ -1,12 +1,3 @@
-"""
-Máy chủ FastAPI trung tâm (backend/main.py) cho hệ thống:
-"Nhận dạng trạng thái buồn ngủ của người điều khiển phương tiện ô tô
- sử dụng kết hợp mô hình YOLO26 và mạng học sâu CNN"
-
-Hỗ trợ MJPEG Video Streaming thời gian thực, WebSockets Telemetry, tải lên video kiểm thử (.mp4),
-mô phỏng thông số xe (Vận tốc, Cần số P/N/D), Chế độ Hồng ngoại Ban đêm (IR Mode),
-lưu trữ SQLite, xuất báo cáo CSV và gửi cảnh báo khẩn cấp qua Telegram Bot.
-"""
 
 import asyncio
 import json
