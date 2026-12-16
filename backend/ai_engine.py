@@ -1,12 +1,3 @@
-"""
-Luồng xử lý Thị giác Máy tính & Học sâu 2 Giai đoạn thời gian thực (backend/ai_engine.py):
-- Giai đoạn 1: YOLO26 (yolo26n.pt NMS-Free) phát hiện người lái + MediaPipe FaceLandmarker (478 điểm 3D,
-  tự động dự phòng OpenCV Haar Cascade) định vị Mắt trái, Mắt phải, Miệng & góc cúi đầu (Head Pitch/Yaw).
-  Hỗ trợ bộ lọc giả lập Camera Hồng ngoại Ban đêm (Night/IR Mode).
-- Giai đoạn 2: Mạng học sâu MobileNetV3-Small (models/cnn_driver_state.pth) tính xác suất Softmax
-  P(Nhắm mắt) & P(Ngáp) kết hợp chỉ số hình học EAR/MAR (Cơ chế Zero-Crash không bao giờ văng lỗi).
-- Bộ lọc ngữ cảnh xe đỗ (Cần số P/N/D & Vận tốc km/h) + Cảnh báo đa tầng 3 mức.
-"""
 
 import base64
 import math
