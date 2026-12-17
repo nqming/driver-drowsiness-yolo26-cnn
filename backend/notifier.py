@@ -7,7 +7,6 @@ import requests
 
 
 class TelegramNotifier:
-    """Quản lý cấu hình và gửi cảnh báo kèm ảnh chụp hiện trường qua Telegram Bot API."""
 
     def __init__(self) -> None:
         self.bot_token: str = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
