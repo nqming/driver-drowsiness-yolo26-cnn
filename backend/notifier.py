@@ -1,8 +1,3 @@
-"""
-Module gửi cảnh báo khẩn cấp qua Telegram Bot (backend/notifier.py)
-khi phát hiện vi phạm Mức 2 (NGUY HIỂM: TÀI XẾ NGỦ GẬT!).
-Hoạt động bất đồng bộ trên luồng nền (Zero-Crash, không gây trễ luồng video thời gian thực).
-"""
 
 import os
 import threading
