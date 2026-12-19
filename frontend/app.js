@@ -274,7 +274,7 @@
     }
   }
 
-  // ==================== KẾT NỐI WEBSOCKET & DỰ PHÒNG POLLING ====================
+  // KẾT NỐI WEBSOCKET & DỰ PHÒNG POLLING 
   function connectTelemetrySocket() {
     const proto = window.location.protocol === "https:" ? "wss" : "ws";
     ws = new WebSocket(`${proto}://${window.location.host}/ws/telemetry`);
