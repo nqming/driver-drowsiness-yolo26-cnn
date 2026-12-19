@@ -1,5 +1,5 @@
 (() => {
-  // ==================== TRẠNG THÁI ỨNG DỤNG ====================
+  // TRẠNG THÁI ỨNG DỤNG
   let audioEnabled = true;
   let audioCtx = null;
   let sirenInterval = null;
