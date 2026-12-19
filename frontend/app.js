@@ -96,7 +96,7 @@
   // Mở khóa AudioContext ngay lần tương tác đầu tiên của người dùng
   document.addEventListener("click", () => ensureAudioContext(), { once: true });
 
-  // ==================== KHỞI TẠO BIỂU ĐỒ CHART.JS 30 GIÂY ====================
+  // KHỞI TẠO BIỂU ĐỒ CHART.JS 30 GIÂY 
   const MAX_POINTS = 60; // 60 điểm * 0.5s = 30 giây gần nhất
   const chartLabels = Array(MAX_POINTS).fill("");
   const dataClosed = Array(MAX_POINTS).fill(0);
