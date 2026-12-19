@@ -17,7 +17,7 @@
   let lastLogsFetchTs = 0;
   let cachedFigures = [];
 
-  // ==================== KHỞI TẠO WEB AUDIO API & WEB SPEECH API ====================
+  // KHỞI TẠO WEB AUDIO API & WEB SPEECH API 
   function ensureAudioContext() {
     if (!audioCtx) {
       const AudioContextClass = window.AudioContext || window.webkitAudioContext;
